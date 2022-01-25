@@ -6,3 +6,10 @@
 - Ethan will assist with whoever needs help
 - Discussed potential scrum master and product owner roles
 - Discussed biweekly meeting time with Andre House and another weekly scrum time which will be Friday at 3:45pm and Monday at 6:30pm
+
+## 1/24/2022 6:40pm SCRUM Meeting
+### Attendees: Elizabeth, John, MaryGrace, Ethan
+- Ethan was assigned SCRUM master
+- John was assigned product owner
+- talked about Trello
+- talked about adding more user stories before next meeting
