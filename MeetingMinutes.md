@@ -1,4 +1,4 @@
-## 1/20/2022 1:15pm Zoom Meeting
+## 1/20/2022 1:15pm SCRUM Meeting
 ### Attendees: Elizabeth, John, MaryGrace
 - John will work on edits to the final project proposal
 - MaryGrace will get Trello set up to track story and sprint progress
