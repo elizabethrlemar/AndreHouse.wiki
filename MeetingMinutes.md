@@ -12,4 +12,18 @@
 - Ethan was assigned SCRUM master
 - John was assigned product owner
 - talked about Trello
-- talked about adding more user stories before next meeting
+- talked about adding more user stories before the next meeting
+
+## 1/28/2022 3:45pm SCRUM Meeting
+### Attendees: Elizabeth, John, MaryGrace
+- Discussed what we should talk about with Brad at the biweekly meeting (should they be added to the git repo, clarifying questions about the look and feel of the app, general updates on initial progress)
+- Elizabeth will do some more research on Firebase databases to use for our data for the team to decide on in the Monday SCRUM
+- Everyone is all set up with Android Studio
+- MaryGrace set up the Trello and the team added stories for the current and next sprint
+- John moved completed tasks to done and made sure the team was on track
+
+## 1/28/2022 4:00pm Biweekly meeting with Brad 
+### Attendees: Elizabeth, John, MaryGrace
+- Brad will ask his team what they would like access to during the course of our project
+- John asked clarifying questions about the look and feel of the app especially with the "I Need..." button so we know how to complete it
+- Brad said that his demo app is just a start and we have creative freedom with how it looks as long as we continue to check in about that
