@@ -27,3 +27,8 @@
 - Brad will ask his team what they would like access to during the course of our project
 - John asked clarifying questions about the look and feel of the app especially with the "I Need..." button so we know how to complete it
 - Brad said that his demo app is just a start and we have creative freedom with how it looks as long as we continue to check in about that
+
+## 1/31/2022 7:00pm SCRUM Meeting
+### Attendees: Elizabeth, John, MaryGrace, Ethan
+- Started sprint 2
+- Distributed new stories
