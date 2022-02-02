@@ -23,7 +23,7 @@
 - John moved completed tasks to done and made sure the team was on track
 
 ## 1/28/2022 4:00pm Biweekly meeting with Brad 
-### Attendees: Elizabeth, John, MaryGrace
+### Attendees:Elizabeth, John, MaryGrace
 - Brad will ask his team what they would like access to during the course of our project
 - John asked clarifying questions about the look and feel of the app especially with the "I Need..." button so we know how to complete it
 - Brad said that his demo app is just a start and we have creative freedom with how it looks as long as we continue to check in about that
@@ -32,3 +32,7 @@
 ### Attendees: Elizabeth, John, MaryGrace, Ethan
 - Started sprint 2
 - Distributed new stories
+- John will create the Homepage
+- ELizabeth will create databases for username and password
+- Ethan will create the Login page
+- MaryGrace will create the shower and clothing closet buttons for the homepage
