@@ -33,6 +33,6 @@
 - Started sprint 2
 - Distributed new stories
 - John will create the Homepage
-- ELizabeth will create databases for username and password
+- Elizabeth will create databases for username and password
 - Ethan will create the Login page
 - MaryGrace will create the shower and clothing closet buttons for the homepage
