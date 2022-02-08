@@ -36,3 +36,11 @@
 - Elizabeth will create databases for username and password
 - Ethan will create the Login page
 - MaryGrace will create the shower and clothing closet buttons for the homepage
+
+## 2/7/22 7:00pm SCRUM Meeting
+## Attendees: John, Ethan, MaryGrace
+- Went over our progress
+- MaryGrace finished the home page buttons
+- Ethan finished the login page
+- John created a base homepage and fixed the sizing for different types of phones
+- Need to implement a database for login information
