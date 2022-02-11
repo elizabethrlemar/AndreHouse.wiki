@@ -4,7 +4,7 @@ Quick Links:
 
 [MeetingMinutes](elizabethrlemar/andreHouse/wiki/MeetingMinutes)
 
-[SPRINT1Summary](/elizabethrlemar/andre_house/wiki/SPRINT1Summary)
+[SPRINT1Summary](https://github.com/elizabethrlemar/AndreHouse/wiki/ProjectSummary)
 
 [ProjectSummary](/elizabethrlemar/andre_house/wiki/ProjectSummary)
 
