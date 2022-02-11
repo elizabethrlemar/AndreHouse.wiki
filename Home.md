@@ -2,7 +2,7 @@ Welcome to the Andre House Application Wiki!
 
 Quick Links:
 
-[MeetingMinutes](elizabethrlemar/AndreHouse/wiki/MeetingMinutes)
+[MeetingMinutes](elizabethrlemar/andreHouse/wiki/MeetingMinutes)
 
 [SPRINT1Summary](/elizabethrlemar/andre_house/wiki/SPRINT1Summary)
 
