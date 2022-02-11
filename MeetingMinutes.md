@@ -45,7 +45,7 @@
 - John created a base homepage and fixed the sizing for different types of phones
 - Need to implement a database for login information
 
-##2/10/22 2:00 pm Bi-weekly Meeting with Profs.
+## 2/10/22 2:00 pm Bi-weekly Meeting with Profs.
 ### Attendees: John, Ethan, MaryGrace, Elizabeth
 - Went over what we've done in sprints 1 and 2
 - Discussed the current page flow for different types of users
