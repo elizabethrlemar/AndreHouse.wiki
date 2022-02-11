@@ -38,7 +38,7 @@
 - MaryGrace will create the shower and clothing closet buttons for the homepage
 
 ## 2/7/22 7:00pm SCRUM Meeting
-## Attendees: John, Ethan, MaryGrace
+### Attendees: John, Ethan, MaryGrace
 - Went over our progress
 - MaryGrace finished the home page buttons
 - Ethan finished the login page
@@ -46,7 +46,7 @@
 - Need to implement a database for login information
 
 ##2/10/22 2:00 pm Bi-weekly Meeting with Profs.
-## Attendees: John, Ethan, MaryGrace, Elizabeth
+### Attendees: John, Ethan, MaryGrace, Elizabeth
 - Went over what we've done in sprints 1 and 2
 - Discussed the current page flow for different types of users
 - Prof. and Tessa gave recommendations of what to change and add to our next bi- 
