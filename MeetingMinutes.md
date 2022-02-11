@@ -51,3 +51,13 @@
 - Discussed the current page flow for different types of users
 - Prof. and Tessa gave recommendations of what to change and add to our next bi- 
  weekly report
+
+## 2/11/22 3:45 pm SCRUM Meeting
+### Attendees: John, Ethan, MaryGrace, Elizabeth
+- Assigned new roles for Sprint 3
+- MaryGrace will work on the Sign-up page
+- John will research authentication plugins
+- Elizabeth will work on connecting the databases
+- Ethan will connect the database to the Login Page
+- Elizabeth will be the Scrum Master
+- John will be the product owner
