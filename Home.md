@@ -2,7 +2,7 @@ Welcome to the Andre House Application Wiki!
 
 Quick Links:
 
-[MeetingMinutes](elizabethrlemar/andreHouse/wiki/MeetingMinutes)
+[MeetingMinutes](https://github.com/elizabethrlemar/AndreHouse/wiki/MeetingMinutes)
 
 [SPRINT1Summary](https://github.com/elizabethrlemar/AndreHouse/wiki/ProjectSummary)
 
