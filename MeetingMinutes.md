@@ -50,4 +50,4 @@
 - Went over what we've done in sprints 1 and 2
 - Discussed the current page flow for different types of users
 - Prof. and Tessa gave recommendations of what to change and add to our next bi- 
-  weekly report
+ weekly report
