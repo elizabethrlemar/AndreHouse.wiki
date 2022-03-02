@@ -61,3 +61,17 @@
 - Ethan will connect the database to the Login Page
 - Elizabeth will be the Scrum Master
 - John will be the product owner
+
+## 2/25/22 3:45 pm SCRUM Meeting
+### Attendees: John, Ethan, Elizabeth
+- 
+
+## 3/1/22 6:15 pm SCRUM Meeting
+### Attendees: John, Ethan, MaryGrace, Elizabeth
+- Assigned new roles for Sprint 4
+- MaryGrace will add user interface to the shower page. 
+- John will create the basic anonymous shower and clothing closet page
+- Elizabeth will add a shower line to the firebase
+- Ethan will Work on testing and verification
+- MaryGrace will be the Scrum Master
+- John will be the product owner
