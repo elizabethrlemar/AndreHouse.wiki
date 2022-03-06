@@ -75,3 +75,7 @@
 - Ethan will Work on testing and verification
 - MaryGrace will be the Scrum Master
 - John will be the product owner
+
+## 3/4/22 4:00 pm Bi-weekly Meeting with Brad
+### Attendees: John, Ethan, MaryGrace
+- Asked clarifying questions about the shower page functionalities 
