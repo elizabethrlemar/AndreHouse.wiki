@@ -6,6 +6,5 @@ Quick Links:
 
 [SPRINT1Summary](https://github.com/elizabethrlemar/AndreHouse/wiki/SPRINT1Summary)
 
-[ProjectSummary](https://github.com/elizabethrlemar/AndreHouse/wiki/ProjectSummary)
+[Installation Guide](https://github.com/elizabethrlemar/AndreHouse/wiki/InstallationGuide)
 
-[UserGuide](https://github.com/elizabethrlemar/AndreHouse/wiki/UserGuide)
